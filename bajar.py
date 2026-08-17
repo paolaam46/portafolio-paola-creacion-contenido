@@ -13,6 +13,8 @@ import sys
 import subprocess
 from datetime import datetime
 
+import utils.transport
+import utils.session
 def run_cmd(cmd, cwd=None):
     """Ejecuta un comando de consola y devuelve el objeto CompletedProcess."""
     return subprocess.run(cmd, cwd=cwd, text=True, capture_output=True, shell=isinstance(cmd, str))
